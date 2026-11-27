@@ -1,0 +1,23 @@
+# Dependencias
+node_modules/
+.pnpm-store/
+
+# Build
+client/dist/
+server/dist/
+
+# Entorno
+.env
+.env.local
+*.env.local
+
+# Logs y temporales
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.dsh-probe.txt
+
+# Editor
+.vscode/
+.idea/
